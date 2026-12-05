@@ -4,11 +4,11 @@
 
 ## Repository evidence
 
-The repository currently contains a public profile README, brand material, and
-architecture documentation. No engine implementation, deployed API, model-serving
-integration, compute scheduler, runtime service, or production environment is
-established by these files. Reassess this statement against repository contents before
-making future status claims.
+The repository includes a PHP messaging API and its mail-delivery integration.
+Its configured production hostname is
+`https://aether-signal-messaging.arybit.co.ke`; this does not establish a live
+deployment or production reachability. Architecture documentation remains
+proposed unless stated otherwise.
 
 ## Status vocabulary
 
