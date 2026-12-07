@@ -1,6 +1,15 @@
 # Authentication and Authorization
 
-**Status: Proposed; no identity protocol or provider is selected.**
+**Status:** AION identity design remains proposed. The PHP email API implements a
+service-to-service bearer token check; it is not end-user authentication.
+
+## Signal email API service authentication
+
+The email API requires `Authorization: Bearer <token>` on every `POST`. It compares
+the presented token against `SIGNAL_MESSAGING_API_TOKEN` with `hash_equals`; a
+missing or malformed server token fails closed. Configure a random value of at
+least 32 characters on both Signal Messaging and each trusted caller, and keep it
+in server-side secret storage. Never put it in browser code or log request headers.
 
 ## Authentication
 

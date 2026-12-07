@@ -8,11 +8,12 @@ Arybit ecosystem.
 ## Current status
 
 This documentation directory describes the proposed AION architecture. The parent
-repository also contains a PHP Signal messaging API configured for
-`https://aether-signal-messaging.arybit.co.ke`. The configured host does not verify
-deployment or reachability. The architecture, interfaces, schemas, diagrams,
-security controls, and integration flows below remain proposals unless specifically
-labeled otherwise. See
+repository also contains a PHP email API configured for
+`https://aether-signal-messaging.arybit.co.ke`; its source requires a
+server-to-server bearer token configured through `SIGNAL_MESSAGING_API_TOKEN`.
+The configured host does not verify deployment or reachability. The architecture,
+interfaces, schemas, diagrams, security controls, and integration flows below
+remain proposals unless specifically labeled otherwise. See
 [development status](01-foundation/development-status.md) for the status vocabulary.
 
 ## Reading path

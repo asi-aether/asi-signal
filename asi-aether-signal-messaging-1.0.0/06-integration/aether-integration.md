@@ -1,10 +1,13 @@
 # AION–AETHER Integration Contract
 
-**Status: Proposed; the Signal messaging host is configured, but live integration is unverified.**
+**Status:** AION platform architecture remains proposed; Keystone email transport is
+implemented in source. Deployment and live connectivity are unverified.
 
 The configured Signal messaging hostname is
-`https://aether-signal-messaging.arybit.co.ke`. This target does not define an
-integration contract or prove service availability.
+`https://aether-signal-messaging.arybit.co.ke`. The PHP email API uses a
+server-to-server bearer token; see the
+[application integration contract](application-integration.md). The hostname
+does not prove service availability.
 
 ## Complementary responsibilities
 
